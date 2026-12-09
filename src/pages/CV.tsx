@@ -2,7 +2,7 @@ import { Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export default function CV() {
-  const pdfUrl = `${import.meta.env.BASE_URL}cv.pdf`;
+  const pdfUrl = `${import.meta.env.BASE_URL}cv.pdf?v=${__CV_HASH__}`;
 
   return (
     <div className="min-h-screen flex flex-col bg-background">
