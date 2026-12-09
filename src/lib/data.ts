@@ -9,13 +9,26 @@ import {
   Cpu,
 } from "lucide-react";
 
+export type ProjectItem = {
+  id: string;
+  title: string;
+  year: string;
+  description: string;
+  tags: string[];
+  links: {
+    paper?: string;
+    code?: string;
+    demo?: string;
+  };
+};
+
 export const PORTFOLIO_DATA = {
   personal: {
     name: "Boris Oskolkov",
-    title: "PhD Researcher · Industrial Engineering & Machine Learning",
-    email: "boris.oskolkov@okstate.edu",
-    location: "Stillwater, OK, USA",
-    bio: "PhD candidate in Industrial Engineering at Oklahoma State University, researching incremental machine learning, cybersecurity in smart manufacturing, and additive manufacturing process monitoring. I develop data-driven solutions that bridge advanced ML methods and real-world engineering systems.",
+    title: "Postdoctoral Associate · Industrial AI & Machine Learning",
+    email: "bos@umd.edu",
+    location: "College Park, MD, USA",
+    bio: "Postdoctoral Associate at the Industrial AI Center, University of Maryland, with a PhD in Industrial Engineering and Management from Oklahoma State University. My research focuses on machine learning for industrial quality assessment, incremental learning, cybersecurity in smart manufacturing, and additive manufacturing process monitoring.",
     avatarUrl: `${import.meta.env.BASE_URL}images/headshot.png`,
     socials: {
       linkedin: "https://linkedin.com/in/boris-oskolkov",
@@ -25,57 +38,63 @@ export const PORTFOLIO_DATA = {
   },
   skills: [
     {
-      category: "Programming Languages",
+      category: "Programming",
       icon: Code,
       items: [
         "Python",
-        "MATLAB",
-        "R",
         "C/C++",
-        "Solidity",
+        "R",
+        "MATLAB",
+        "Solidity (Blockchain)",
+        "SQL",
+        "Assembly",
         "Embedded C/C++ (ARM Cortex-M, ESP32)",
       ],
     },
     {
-      category: "Machine Learning",
+      category: "Machine Learning & AI",
       icon: Lightbulb,
       items: [
         "PyTorch",
-        "Keras",
         "TensorFlow",
+        "Keras",
         "Scikit-Learn",
-        "Incremental Learning",
+        "CNNs & Transformers",
+        "Incremental / Online Learning",
+        "Domain Adaptation",
         "Knowledge Distillation",
         "KAN Networks",
       ],
     },
     {
-      category: "Data & Analysis",
+      category: "Data Science & Analytics",
       icon: Microscope,
       items: [
-        "NumPy",
         "Pandas",
+        "NumPy",
         "SciPy",
         "Matplotlib",
         "Seaborn",
-        "Statistical Modeling",
+        "Plotly",
+        "Statistical Process Control (SPC)",
+        "Time-Series Analysis",
         "Process Monitoring",
       ],
     },
     {
-      category: "Engineering & Research",
+      category: "Tools & Engineering",
       icon: BookOpen,
       items: [
-        "PCB Design (Altium Designer)",
-        "CAD Modeling",
         "Git",
-        "SQL",
+        "Docker",
+        "Linux",
+        "Altium Designer (PCB)",
+        "SolidWorks (CAD)",
+        "LaTeX",
         "Additive Manufacturing",
-        "Blockchain / Smart Contracts",
         "Cybersecurity",
         "Quality Control",
-        "Curriculum Design",
-        "Teaching",
+        "Teaching & Curriculum Design",
       ],
     },
   ],
@@ -86,7 +105,7 @@ export const PORTFOLIO_DATA = {
         "Knowledge Distillation for Domain Incremental Learning in Smart Manufacturing",
       year: "2026",
       description:
-        "Proposed a knowledge distillation-empowered domain incremental learning method with flexible model selection for smart manufacturing applications. Published in Journal of Manufacturing Systems (2026).",
+        "Proposed a knowledge distillation-empowered domain incremental learning method with flexible model selection for smart manufacturing applications. Published in Journal of Manufacturing Systems, Vol. 86 (Jun. 2026).",
       tags: [
         "Knowledge Distillation",
         "Domain Incremental Learning",
@@ -108,7 +127,6 @@ export const PORTFOLIO_DATA = {
         "Process monitoring",
         "Knowledge Distillation",
         "Incremental learning",
-        "Computer aided software engineering",
         "Automation",
         "3D printing",
         "Feature extraction",
@@ -176,7 +194,7 @@ export const PORTFOLIO_DATA = {
       title: "Cybersecurity in Additive Manufacturing: Systematic Review",
       year: "in review",
       description:
-        "Co-authored a systematic review of data analytics for cyber-physical security in additive manufacturing, identifying key challenges and future research directions. Submitted to Journal of Manufacturing Systems.",
+        "Co-authored a systematic review of data analytics for cyber-physical security in additive manufacturing, identifying key challenges and future research directions. Submitted to The International Journal of Advanced Manufacturing Technology.",
       tags: [
         "Cybersecurity",
         "Additive Manufacturing",
@@ -185,14 +203,34 @@ export const PORTFOLIO_DATA = {
       ],
       links: {},
     },
-  ],
+  ] as ProjectItem[],
   experience: [
+    {
+      id: "exp-0",
+      type: "work",
+      role: "Postdoctoral Associate",
+      institution: "Industrial AI Center, University of Maryland, College Park, MD",
+      dates: "Aug 2026 – Present",
+      description:
+        "Conducting research in machine learning for quality assessment in industrial settings. Leading research surveys and practical studies for Industrial AI Center industry partners, and co-instructing and managing ENME 485/691 (Industrial Artificial Intelligence).",
+      icon: Microscope,
+    },
+    {
+      id: "exp-5",
+      type: "education",
+      role: "PhD in Industrial Engineering and Management",
+      institution: "Oklahoma State University, Stillwater, OK — GPA: 4.0",
+      dates: "Aug 2022 – Jul 2026",
+      description:
+        "Research focus: incremental machine learning, blockchain-based cybersecurity, and process monitoring in smart/additive manufacturing. First Place at MSEC Doctoral Symposium (2026), Finalist at NAMRC 54 Student Research Competition (2026), President of Student INFORMS Chapter (2025–2026), and 2nd Prize in Riata Business Plan Competition (2025).",
+      icon: GraduationCap,
+    },
     {
       id: "exp-1",
       type: "work",
       role: "Graduate Research Assistant",
       institution: "Oklahoma State University, Stillwater, OK",
-      dates: "Aug 2022 – Present",
+      dates: "Aug 2022 – Jul 2026",
       description:
         "Integrated self-written blockchain with ML-based online monitoring for additive manufacturing. Designed and conducted 5+ in-situ AM experiments using scikit-learn and PyTorch, achieving 10% accuracy gains. Mapped SQL data in pipe inspection projects, reducing manual inspection time by 50%+. Set up a wireless multi-sensor data collection system.",
       icon: Microscope,
@@ -202,20 +240,10 @@ export const PORTFOLIO_DATA = {
       type: "work",
       role: "Instructor & Teaching Assistant",
       institution: "Oklahoma State University, Stillwater, OK",
-      dates: "Aug 2022 – May 2025",
+      dates: "Aug 2022 – May 2026",
       description:
-        "Instructor of record for IEM 3503 (Engineering Economic Analysis) and IEM 4103/5103 (Quality Control & Reliability Analysis). TA for ENGR 1412. Advised 100+ students per semester via office hours and email; managed Canvas LMS for two semesters.",
+        "Instructor of record for IEM 3503 (Engineering Economic Analysis), IEM 4103/5103 (Quality Control & Reliability Analysis), and ENGR 1412 (Introductory Engineering Computer Programming); TA for IEM 3503. Advised 100+ students per semester via office hours and email; managed Canvas LMS.",
       icon: BookOpen,
-    },
-    {
-      id: "exp-5",
-      type: "education",
-      role: "PhD in Industrial Engineering and Management",
-      institution: "Oklahoma State University, Stillwater, OK — GPA: 4.0",
-      dates: "Aug 2022 – Aug 2026 (tentative)",
-      description:
-        "Research focus: incremental machine learning, blockchain-based cybersecurity, and process monitoring in smart/additive manufacturing. President, Student INFORMS Chapter (2025–2026). Multiple award recipient including 2nd prize in Riata Business Plan Competition 2025.",
-      icon: GraduationCap,
     },
     {
       id: "exp-6",
@@ -242,7 +270,7 @@ export const PORTFOLIO_DATA = {
       type: "work",
       role: "Lead Electrical & Mechanical Engineer",
       institution: "Zaslon JSC, Saint-Petersburg, Russia",
-      dates: "Oct 2018 – Aug 2021",
+      dates: "Jun 2018 – Aug 2021",
       description:
         "Engineered analog/digital circuits and PCB layouts using Altium Designer. Programmed PIC microcontrollers in assembly. Led a team of three mechanical engineers developing products for extreme environments from concept to prototype, supervised production flow and quality.",
       icon: Briefcase,

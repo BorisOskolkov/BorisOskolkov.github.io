@@ -22,7 +22,7 @@ export const CONTENT = {
   projects: {
     heading: "Selected Research",
     subheading:
-      "A selection of my publications and ongoing research in incremental machine learning, cybersecurity in smart manufacturing, and additive manufacturing process monitoring.",
+      "A selection of my publications and ongoing research in industrial AI, incremental machine learning, cybersecurity in smart manufacturing, and additive manufacturing process monitoring.",
     scholarLink: "See my Google scholar for full publication list",
     scholarHref: "https://scholar.google.com/citations?user=40ITeewAAAAJ",
   },

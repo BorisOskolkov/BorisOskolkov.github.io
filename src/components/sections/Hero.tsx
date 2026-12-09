@@ -29,7 +29,7 @@ export function Hero() {
               </p>
               
               <div className="flex flex-wrap items-center gap-4 mb-10 text-sm text-muted-foreground font-medium">
-                <a href="https://maps.google.com/?q=Stillwater,OK" target="_blank" rel="noreferrer" className="flex items-center gap-2 bg-muted/50 px-3 py-1.5 rounded-full border border-border/50 hover:border-primary/50 hover:text-primary transition-colors">
+                <a href={`https://maps.google.com/?q=${encodeURIComponent(PORTFOLIO_DATA.personal.location)}`} target="_blank" rel="noreferrer" className="flex items-center gap-2 bg-muted/50 px-3 py-1.5 rounded-full border border-border/50 hover:border-primary/50 hover:text-primary transition-colors">
                   <MapPin size={16} className="text-primary" />
                   {PORTFOLIO_DATA.personal.location}
                 </a>
