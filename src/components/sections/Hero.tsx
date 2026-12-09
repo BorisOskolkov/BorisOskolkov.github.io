@@ -8,7 +8,7 @@ export function Hero() {
   return (
     <section
       id="about"
-      className="relative overflow-hidden pt-36 pb-20 md:pt-72 md:pb-24 min-h-[90vh] flex items-center bg-[#fefefe] dark:bg-background"
+      className="relative overflow-hidden pt-36 pb-20 md:pt-64 md:pb-24 min-h-[90vh] flex items-center bg-[#fefefe] dark:bg-background"
     >
       {/* Background image */}
       <div
@@ -29,10 +29,6 @@ export function Hero() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
             >
-              <h2 className="text-primary font-medium tracking-wide mb-3 flex items-center gap-2">
-                <span className="w-8 h-px bg-primary inline-block"></span>
-                {PORTFOLIO_DATA.personal.title}
-              </h2>
               <h1 className="font-display text-5xl sm:text-6xl lg:text-7xl font-bold text-foreground leading-[1.1] mb-6 text-balance">
                 {PORTFOLIO_DATA.personal.name}
               </h1>
