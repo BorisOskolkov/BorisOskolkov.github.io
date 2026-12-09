@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import { Mail, MapPin, Github } from "lucide-react";
 import { PORTFOLIO_DATA } from "@/lib/data";
 import { CONTENT } from "@/lib/content";
@@ -21,7 +21,7 @@ export function Contact() {
   return (
     <section id="contact" className="py-24">
       <div className="max-w-4xl mx-auto px-6 md:px-12">
-        <motion.div
+        <m.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -95,7 +95,7 @@ export function Contact() {
               </a>
             </div>
           </div>
-        </motion.div>
+        </m.div>
       </div>
     </section>
   );

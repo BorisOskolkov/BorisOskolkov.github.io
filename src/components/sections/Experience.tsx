@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import { PORTFOLIO_DATA } from "@/lib/data";
 import { CONTENT } from "@/lib/content";
 
@@ -14,7 +14,7 @@ export function Experience() {
           {PORTFOLIO_DATA.experience.map((item, index) => {
             const Icon = item.icon;
             return (
-              <motion.div 
+              <m.div 
                 key={item.id}
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
@@ -44,7 +44,7 @@ export function Experience() {
                     {item.description}
                   </p>
                 </div>
-              </motion.div>
+              </m.div>
             );
           })}
         </div>

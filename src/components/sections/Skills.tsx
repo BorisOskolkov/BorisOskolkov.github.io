@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { PORTFOLIO_DATA } from "@/lib/data";
 import { CONTENT } from "@/lib/content";
@@ -26,7 +26,7 @@ export function Skills() {
           </h2>
         </div>
 
-        <motion.div 
+        <m.div 
           variants={containerVariants}
           initial="hidden"
           whileInView="visible"
@@ -36,7 +36,7 @@ export function Skills() {
           {PORTFOLIO_DATA.skills.map((skillGroup) => {
             const Icon = skillGroup.icon;
             return (
-              <motion.div key={skillGroup.category} variants={itemVariants}>
+              <m.div key={skillGroup.category} variants={itemVariants}>
                 <Card className="h-full border-border/50 shadow-sm bg-card/50 hover:bg-card transition-colors">
                   <CardHeader className="pb-4">
                     <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center mb-3">
@@ -55,10 +55,10 @@ export function Skills() {
                     </ul>
                   </CardContent>
                 </Card>
-              </motion.div>
+              </m.div>
             );
           })}
-        </motion.div>
+        </m.div>
       </div>
     </section>
   );

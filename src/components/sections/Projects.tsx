@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import { ExternalLink, Github, FileText, ArrowUpRight } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { PORTFOLIO_DATA } from "@/lib/data";
@@ -28,7 +28,7 @@ export function Projects() {
           <p className="text-muted-foreground text-lg">{CONTENT.projects.subheading}</p>
         </div>
 
-        <motion.div
+        <m.div
           variants={containerVariants}
           initial="hidden"
           whileInView="visible"
@@ -36,7 +36,7 @@ export function Projects() {
           className="flex flex-col gap-4"
         >
           {PORTFOLIO_DATA.projects.map((project) => (
-            <motion.div key={project.id} variants={itemVariants}>
+            <m.div key={project.id} variants={itemVariants}>
               <div className="group flex gap-6 bg-card border border-border/50 rounded-2xl px-6 py-5 hover:border-primary/30 hover:shadow-md shadow-sm transition-all duration-300">
                 {/* Year */}
                 <div className="shrink-0 pt-0.5">
@@ -106,9 +106,9 @@ export function Projects() {
                   </div>
                 </div>
               </div>
-            </motion.div>
+            </m.div>
           ))}
-        </motion.div>
+        </m.div>
 
         <div className="mt-10 text-center">
           <a

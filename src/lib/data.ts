@@ -29,7 +29,7 @@ export const PORTFOLIO_DATA = {
     email: "bos@umd.edu",
     location: "College Park, MD, USA",
     bio: "Postdoctoral Associate at the Industrial AI Center, University of Maryland, with a PhD in Industrial Engineering and Management from Oklahoma State University. My research focuses on machine learning for industrial quality assessment, incremental learning, cybersecurity in smart manufacturing, and additive manufacturing process monitoring.",
-    avatarUrl: `${import.meta.env.BASE_URL}images/headshot.png`,
+    avatarUrl: `${import.meta.env.BASE_URL}images/headshot.webp`,
     socials: {
       linkedin: "https://linkedin.com/in/boris-oskolkov",
       github: "https://github.com/borisOskolkov",
@@ -320,7 +320,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     description:
       "Led a team at OSU's Riata Center for Entrepreneurship Big City High-Tech Pitch & Poster competition (2023). Pitched MemoSpark — an AI app that guides users to strike better poses in photos using real-time body analysis. Took 2nd place and a $700 prize.",
     date: "2023",
-    imageUrl: `${import.meta.env.BASE_URL}images/riata-pitch-winner.jpg`,
+    imageUrl: `${import.meta.env.BASE_URL}images/riata-pitch-winner.webp`,
     tags: [
       "Entrepreneurship",
       "AI App",
@@ -336,7 +336,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     description:
       "Consulted the senior design team that won 1st place at OSU's College of Engineering, Architecture and Technology capstone showcase (Fall 2025). The team built Q-Tag — a wearable smart name tag with NFC, Bluetooth, and a compact microcontroller design that lets users share contact info instantly.",
     date: "April 2025",
-    imageUrl: `${import.meta.env.BASE_URL}images/qtag-senior-design.jpg`,
+    imageUrl: `${import.meta.env.BASE_URL}images/qtag-senior-design.webp`,
     tags: ["Senior Design", "NFC", "Wearable Tech", "OSU", "1st Place"],
   },
   {
@@ -347,7 +347,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     description:
       "Served as technical consultant for Inhaler Innovations at the OSU Riata Center Business Plan Competition 2025. The team won 2nd place in the Rising Entrepreneur track with a smart inhaler solution designed to improve medication adherence and patient outcomes.",
     date: "2025",
-    imageUrl: `${import.meta.env.BASE_URL}images/inhaler-innovations-2025.jpg`,
+    imageUrl: `${import.meta.env.BASE_URL}images/inhaler-innovations-2025.webp`,
     tags: [
       "Business Plan",
       "MedTech",
@@ -363,7 +363,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     description:
       "Presented research on Kolmogorov-Arnold Networks (KANs) for incremental learning in additive manufacturing process monitoring at the IEEE International Conference on Automation Science and Engineering, The Regal Biltmore, Los Angeles.",
     date: "August 19, 2025",
-    imageUrl: `${import.meta.env.BASE_URL}images/ieee-case-2025.jpg`,
+    imageUrl: `${import.meta.env.BASE_URL}images/ieee-case-2025.webp`,
     link: "https://doi.org/10.1109/CASE58245.2025.11164003",
     tags: [
       "KAN",

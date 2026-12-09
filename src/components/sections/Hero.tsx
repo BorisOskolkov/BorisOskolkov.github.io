@@ -1,4 +1,3 @@
-import { motion } from "framer-motion";
 import { Mail, MapPin, FileText } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { PORTFOLIO_DATA } from "@/lib/data";
@@ -15,7 +14,7 @@ export function Hero() {
         aria-hidden="true"
         className="pointer-events-none select-none absolute inset-x-0 top-14 md:top-16 bottom-0 bg-no-repeat bg-[length:100%_auto] md:bg-cover bg-left-top dark:opacity-15"
         style={{
-          backgroundImage: `url(${import.meta.env.BASE_URL}images/iai-hero-bg.png)`,
+          backgroundImage: `url(${import.meta.env.BASE_URL}images/iai-hero-bg.webp)`,
         }}
       />
 
@@ -24,11 +23,7 @@ export function Hero() {
           
           {/* Content */}
           <div className="lg:col-span-7 order-2 lg:order-1">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5 }}
-            >
+            <div>
               <h1 className="font-display text-5xl sm:text-6xl lg:text-7xl font-bold text-foreground leading-[1.1] mb-6 text-balance">
                 {PORTFOLIO_DATA.personal.name}
               </h1>
@@ -58,28 +53,27 @@ export function Hero() {
                   </a>
                 </Button>
               </div>
-            </motion.div>
+            </div>
           </div>
 
           {/* Image */}
           <div className="lg:col-span-5 order-1 lg:order-2 flex justify-center lg:justify-end">
-            <motion.div
-              initial={{ opacity: 0, scale: 0.9, filter: "blur(10px)" }}
-              animate={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
-              transition={{ duration: 0.7, delay: 0.2 }}
-              className="relative"
-            >
+            <div className="relative">
               <div className="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent rounded-full blur-3xl transform -translate-x-4 translate-y-4"></div>
               <div className="relative w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96 rounded-full border border-border/50 bg-card shadow-2xl overflow-hidden p-2">
                 <div className="w-full h-full rounded-full overflow-hidden bg-muted">
                   <img 
                     src={PORTFOLIO_DATA.personal.avatarUrl} 
                     alt={PORTFOLIO_DATA.personal.name} 
+                    width={384}
+                    height={384}
+                    fetchPriority="high"
+                    decoding="async"
                     className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
                   />
                 </div>
               </div>
-            </motion.div>
+            </div>
           </div>
 
         </div>
