@@ -43,6 +43,16 @@ export function Experience() {
                   <p className="text-muted-foreground leading-relaxed text-sm md:text-base">
                     {item.description}
                   </p>
+                  {"highlights" in item && item.highlights && item.highlights.length > 0 && (
+                    <ul className="mt-3 space-y-2 text-sm text-muted-foreground leading-relaxed">
+                      {item.highlights.map((point) => (
+                        <li key={point} className="flex items-start gap-2.5">
+                          <span className="mt-2 w-1.5 h-1.5 rounded-full bg-primary/60 shrink-0" />
+                          <span>{point}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
               </m.div>
             );

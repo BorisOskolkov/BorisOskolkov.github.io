@@ -216,43 +216,18 @@ export const PORTFOLIO_DATA = {
       icon: Microscope,
     },
     {
-      id: "exp-5",
+      id: "exp-osu",
       type: "education",
-      role: "PhD in Industrial Engineering and Management",
+      role: "PhD & MSc · Graduate Research Assistant & Instructor",
       institution: "Oklahoma State University, Stillwater, OK — GPA: 4.0",
       dates: "Aug 2022 – Jul 2026",
       description:
-        "Research focus: incremental machine learning, blockchain-based cybersecurity, and process monitoring in smart/additive manufacturing. First Place at MSEC Doctoral Symposium (2026), Finalist at NAMRC 54 Student Research Competition (2026), President of Student INFORMS Chapter (2025–2026), and 2nd Prize in Riata Business Plan Competition (2025).",
-      icon: GraduationCap,
-    },
-    {
-      id: "exp-1",
-      type: "work",
-      role: "Graduate Research Assistant",
-      institution: "Oklahoma State University, Stillwater, OK",
-      dates: "Aug 2022 – Jul 2026",
-      description:
-        "Integrated self-written blockchain with ML-based online monitoring for additive manufacturing. Designed and conducted 5+ in-situ AM experiments using scikit-learn and PyTorch, achieving 10% accuracy gains. Mapped SQL data in pipe inspection projects, reducing manual inspection time by 50%+. Set up a wireless multi-sensor data collection system.",
-      icon: Microscope,
-    },
-    {
-      id: "exp-2",
-      type: "work",
-      role: "Instructor & Teaching Assistant",
-      institution: "Oklahoma State University, Stillwater, OK",
-      dates: "Aug 2022 – May 2026",
-      description:
-        "Instructor of record for IEM 3503 (Engineering Economic Analysis), IEM 4103/5103 (Quality Control & Reliability Analysis), and ENGR 1412 (Introductory Engineering Computer Programming); TA for IEM 3503. Advised 100+ students per semester via office hours and email; managed Canvas LMS.",
-      icon: BookOpen,
-    },
-    {
-      id: "exp-6",
-      type: "education",
-      role: "MSc in Industrial Engineering and Management",
-      institution: "Oklahoma State University, Stillwater, OK — GPA: 4.0",
-      dates: "Aug 2022 – Dec 2025",
-      description:
-        "Completed alongside PhD program. Coursework and research spanning operations research, machine learning, and manufacturing systems.",
+        "Earned PhD (Jul 2026) and MSc (Dec 2025) in Industrial Engineering and Management while conducting research and teaching undergraduate and graduate courses.",
+      highlights: [
+        "Research: Incremental machine learning, self-written blockchain cybersecurity, and online process monitoring for additive manufacturing; conducted 5+ in-situ AM experiments (+10% accuracy), built a wireless multi-sensor data collection system, and mapped SQL pipe-inspection data (50%+ reduction in manual inspection time).",
+        "Teaching: Instructor of record for IEM 3503 (Engineering Economic Analysis), IEM 4103/5103 (Quality Control & Reliability Analysis), and ENGR 1412 (Introductory Engineering Computer Programming); TA for IEM 3503. Advised 100+ students per semester.",
+        "Honors & Leadership: First Place at MSEC Doctoral Symposium (2026), Finalist at NAMRC 54 Student Research Competition (2026), President of Student INFORMS Chapter (2025–2026), and 2nd Prize in Riata Business Plan Competition (2025).",
+      ],
       icon: GraduationCap,
     },
     {
