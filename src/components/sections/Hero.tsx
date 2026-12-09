@@ -6,8 +6,20 @@ import { CONTENT } from "@/lib/content";
 
 export function Hero() {
   return (
-    <section id="about" className="pt-32 pb-20 md:pt-48 md:pb-32 min-h-[90vh] flex items-center">
-      <div className="max-w-6xl mx-auto px-6 md:px-12 w-full">
+    <section
+      id="about"
+      className="relative overflow-hidden pt-36 pb-20 md:pt-72 md:pb-24 min-h-[90vh] flex items-center bg-[#fefefe] dark:bg-background"
+    >
+      {/* Background image */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none select-none absolute inset-x-0 top-14 md:top-16 bottom-0 bg-no-repeat bg-[length:100%_auto] md:bg-cover bg-left-top dark:opacity-15"
+        style={{
+          backgroundImage: `url(${import.meta.env.BASE_URL}images/iai-hero-bg.png)`,
+        }}
+      />
+
+      <div className="relative z-10 max-w-6xl mx-auto px-6 md:px-12 w-full">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           
           {/* Content */}
