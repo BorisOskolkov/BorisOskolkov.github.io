@@ -347,9 +347,8 @@ export const GALLERY_ITEMS: GalleryItem[] = [
 
   // ── Poster presentations ──────────────────────────────────────────────
   // Each card opens the popup with the PDF rendered inline (iframe) plus an
-  // "Open PDF" button. To add another poster, copy a block and set pdfUrl to
-  // your PDF — either a same-origin path (drop the file in public/posters/ and
-  // use `${import.meta.env.BASE_URL}posters/my.pdf`) or any public URL.
+  // "Open PDF" button. To add another poster, drop the PDF in public/posters/
+  // and copy a block below with `${import.meta.env.BASE_URL}posters/my.pdf`.
   {
     id: "poster-msec-2026",
     title:
@@ -358,8 +357,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     description:
       "Poster for ASME MSEC 2026 / NAMRC 54 (State College, PA). Replaces the fixed activation functions in a variational autoencoder's bottleneck with Kolmogorov-Arnold Networks (KANs) for unsupervised, image-based defect detection in smart manufacturing. KAN variants widen the separation between normal and anomalous reconstruction-error distributions; the MonKAN variant achieves the highest Cohen's d and AUC-ROC. With Emmanuel Yangue; advisor Dr. Chenang Liu, Oklahoma State University.",
     date: "June 2026",
-    pdfUrl:
-      "https://pub.hyperagent.com/api/published/pbf01KV97KWA4_TSTVRD4Y6N6VCXR5/MSEC-2026-Poster_Boris_v0.8.pdf",
+    pdfUrl: `${import.meta.env.BASE_URL}posters/msec-2026-poster.pdf`,
     tags: [
       "KAN",
       "Variational Autoencoder",
@@ -376,8 +374,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     description:
       "Presented at the 2024 INFORMS Annual Meeting (Seattle, WA). Combines knowledge-distillation-based incremental learning with a Transformer encoder to combat catastrophic forgetting in online process monitoring of cyber-physical and advanced-manufacturing data streams. Using the Transformer only in the pre-training phase, the approach converges faster, overfits less, reaches a higher F-score at the same epoch, and keeps computational cost stable over time. With Zhangyue Shi; advisor Dr. Chenang Liu, Oklahoma State University.",
     date: "October 2024",
-    pdfUrl:
-      "https://pub.hyperagent.com/api/published/pbf01KV97KVZX_83EEAVW2QH57SAWQ/QSR%20Poster_Boris%20Oskolkov_Oklahoma%20State%20University_Incremental%20learning_Transformer.pdf",
+    pdfUrl: `${import.meta.env.BASE_URL}posters/informs-2024-poster.pdf`,
     tags: [
       "Incremental Learning",
       "Knowledge Distillation",
@@ -394,8 +391,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     description:
       "Poster at IEEE EMBC 2024. Introduces Batch Balanced Weighted Sampling for Incremental Learning (IL-BBWS) to address class imbalance and catastrophic forgetting in EHR-based diabetic-retinopathy prediction — replaying a reversed-class-distribution sample of historical data alongside each incoming batch to cut retraining cost while sustaining accuracy. With Anastasiia Oskolkova, Tieming Liu; advisor Dr. Chenang Liu, Oklahoma State University.",
     date: "July 2024",
-    pdfUrl:
-      "https://pub.hyperagent.com/api/published/pbf01KV97M6JD_Y53AM58BG65WMMVM/EMBC24%20poster.pdf",
+    pdfUrl: `${import.meta.env.BASE_URL}posters/embc-2024-poster.pdf`,
     link: "https://doi.org/10.1109/EMBC53108.2024.10782548",
     tags: [
       "Incremental Learning",
@@ -412,8 +408,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     description:
       "Poster presented at ASME MSEC 2023 (International Manufacturing Science and Engineering Conference, paper MSEC2023-112866). Proposes a proof-of-concept that pairs blockchain with an online machine-learning classifier to secure and validate manufacturing data streams in real time — detecting tampering (deletion, alteration, replacement) while improving validation rate from 0.858 (offline) to 0.986 (online). Advisor: Dr. Chenang Liu, Oklahoma State University.",
     date: "June 2023",
-    pdfUrl:
-      "https://pub.hyperagent.com/api/published/pbf01KV975CYD_A2T0F2ZFNNHW4FP0/MSEC2023_112866_Oskolkov.pdf",
+    pdfUrl: `${import.meta.env.BASE_URL}posters/msec-2023-poster.pdf`,
     tags: [
       "Blockchain",
       "Online ML",
