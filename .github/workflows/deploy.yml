@@ -47,14 +47,15 @@ jobs:
       - name: Update public/cv.pdf and commit
         if: steps.cv_check.outputs.rebuild == 'true'
         run: |
-          cp -f cv/CV_Boris_Oskolkov.pdf public/cv.pdf
-          rm -f cv/CV_Boris_Oskolkov.pdf
+          mv -f cv/CV_Boris_Oskolkov.pdf /tmp/cv.pdf
+          git pull --rebase origin main
+          cp -f /tmp/cv.pdf public/cv.pdf
+          rm -f /tmp/cv.pdf
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add public/cv.pdf
           if ! git diff --cached --quiet; then
             git commit -m "Render CV PDF from LaTeX source [skip ci]"
-            git pull --rebase origin main
             git push origin HEAD:main
           fi
 
